@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://dfw.brckel.com/sitemap.xml
+
